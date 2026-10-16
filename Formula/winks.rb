@@ -1,7 +1,6 @@
 class Winks < Formula
   desc "Command-line client for the Winks link shortener"
   homepage "https://github.com/WillCraig/winks-cli"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
